@@ -455,6 +455,7 @@ with tab_scanner:
 
                 if data.get("risk_management_note"):
                     st.success(f"**Built-In Risk & Profit Rule:** {data['risk_management_note']}")
+                    
                 # 5 Robot Standards Checklist
                 st.subheader("🤖 5-Pillar Robot Standards Check")
                 st.markdown(
