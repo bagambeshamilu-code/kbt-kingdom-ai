@@ -458,15 +458,16 @@ with tab_scanner:
 
                 # 5 Robot Standards Checklist
                 st.subheader("🤖 5-Pillar Robot Standards Check")
-                st.markdown("""
-                <div class="pillar-box">
-                    • <b>1. 24/7 Operation:</b> Continuous multi-session readiness across active market hours.<br>
-                    • <b>2. Market Adaptability:</b> Tuned for bullish, bearish, and sideways liquidity conditions.<br>
-                    • <b>3. Speed & Precision:</b> Pre-calculated levels & split lot sizes to reduce execution delay.<br>
-                    • <b>4. Strategy Consistency:</b> Strict SMC/ICT & news rules without emotional over-trading.<br>
-                    • <b>5. Risk Management System:</b> Enforced Stop Loss, Take Profit, per-position risk caps & daily loss limit.
-                </div>
-                """, unsafe_allow_html=True)
+                st.markdown(
+                    '<div class="pillar-box">'
+                    '- <b>1. 24/7 Operation:</b> Continuous multi-session readiness across active market hours.<br>'
+                    '- <b>2. Market Adaptability:</b> Tuned for bullish, bearish, and sideways liquidity conditions.<br>'
+                    '- <b>3. Speed & Precision:</b> Pre-calculated levels & split lot sizes to reduce execution delay.<br>'
+                    '- <b>4. Strategy Consistency:</b> Strict SMC/ICT & news rules without emotional over-trading.<br>'
+                    '- <b>5. Risk Management System:</b> Enforced Stop Loss, Take Profit, per-position risk caps & daily loss limit.'
+                    '</div>',
+                    unsafe_allow_html=True
+                )
 
                 st.subheader("📋 Reasons for Setup")
                 st.info("\n".join([f"• {reason}" for reason in data["setup_reasons"]]))
@@ -529,4 +530,4 @@ with tab_history:
                 mime="text/csv",
                 type="primary",
                 use_container_width=True
-        )
+    )
